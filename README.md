@@ -1,4 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎧 READMIX
+> READMIX는 나만의 독서 취향을 발견하고, 책으로 플레이리스트를 만드는 도서 큐레이션 서비스입니다.
+
+## ✨ 주요 기능
+- 도서 베스트셀러 및 스테디셀러 조회
+- 도서 검색 및 상세 정보 확인
+- 나만의 도서 라이브러리 관리
+- 최대 5권의 도서로 나만의 MIXTAPE 생성
+- 다른 사용자의 MIXTAPE 탐색
+
+## 🛠 사용 기술
+- Next.js (App Router), TypeScript, Tailwind CSS
+  
+## 📅 주차별 진행 상황
+- 1주차 (12/06): 서비스 방향 잡기, book 타입 정의와 컴포넌트 일부 작성
 
 ## Getting Started
 
