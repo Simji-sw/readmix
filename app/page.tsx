@@ -1,33 +1,38 @@
 //import Image from "next/image";
+import MainHeader from "@/components/layout/MainHeader";
+import HeroSection from "@/components/main/HeroSection";
+import BookSection from "@/components/main/BookSection";
+import HotMixSection from "@/components/main/HotMixSection";
+
 import { getBestsellerBooks, getSteadySellerBooks } from "@/services/bookServices";
-import BookCard from "@/components/BookCard";
 
 export default async function Home() {
   const steadyBooks = await getSteadySellerBooks();
   const bestBooks = await getBestsellerBooks();
 
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <div>React CoP toy project 준비</div>
-        <section>
-          <h2>베스트셀러</h2>
+    <div className="min-h-screen bg-[#FAF9F6] text-[#292824]">
+      <MainHeader />
 
-          <div className="flex gap-4">
-            {bestBooks.map((book) => (
-              <BookCard key={book.isbn} book={book} />
-            ))}
-          </div>
-        </section>
-        <section>
-          <h2>스테디셀러</h2>
+      <main className="mx-auto max-w-7xl px-6">
+        <HeroSection />
 
-          <div className="flex gap-4">
-            {steadyBooks.map((book) => (
-              <BookCard key={book.isbn} book={book} />
-            ))}
-          </div>
-        </section>
+        <div className="space-y-16 pb-24">
+          <BookSection
+            title="BESTSELLER"
+            subtitle="지금 가장 많은 사랑을 받고 있는 책"
+            books={bestBooks}
+            href="/books/bestsellers"
+          />
+          <BookSection
+            title="STEADYSELLER"
+            subtitle="시간이 지나도 꾸준히 사랑받는 책"
+            books={steadyBooks}
+            href="/books/steadysellers"
+          />
+
+          <HotMixSection />
+        </div>
       </main>
     </div>
   );
