@@ -1,5 +1,4 @@
 //import Image from "next/image";
-import MainHeader from "@/components/layout/MainHeader";
 import HeroSection from "@/components/main/HeroSection";
 import BookSection from "@/components/main/BookSection";
 import HotMixSection from "@/components/main/HotMixSection";
@@ -12,8 +11,6 @@ export default async function Home() {
 
   return (
     <div className="min-h-screen bg-[#FAF9F6] text-[#292824]">
-      <MainHeader />
-
       <main className="mx-auto max-w-7xl px-6">
         <HeroSection />
 

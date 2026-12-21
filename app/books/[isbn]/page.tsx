@@ -1,4 +1,3 @@
-import MainHeader from "@/components/layout/MainHeader";
 import BookDetail from "@/components/BookDetail";
 
 import { getBookDetail } from "@/services/bookServices";
@@ -21,8 +20,6 @@ export default async function BookDetailPage({ params }: BookDetailPageProps) {
 
   return (
     <div className="min-h-screen bg-[#FAF9F6] text-[#292824]">
-      <MainHeader />
-
       <BookDetail book={book} />
     </div>
   );

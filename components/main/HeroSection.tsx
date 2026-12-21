@@ -30,7 +30,7 @@ export default function HeroSection() {
         </p>
 
         <Link
-          href="/my-mixtape/create"
+          href="/my-mixtape/new"
           className="mt-8 w-fit rounded-full bg-[#C16E43] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#A95B35]"
         >
           + 나만의 믹스 만들기

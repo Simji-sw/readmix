@@ -1,19 +1,23 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 import Link from "next/link";
 
 export default function MainHeader() {
+  const router = useRouter();
+
   const [keyword, setKeyword] = useState("");
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
 
-    if (!keyword.trim()) return;
+    const trimmedKeyword = keyword.trim();
 
-    // 추후 검색 결과 페이지로 이동
-    //window.location.href = `/search?keyword=${encodeURIComponent(keyword)}`;
+    if (!trimmedKeyword) return;
+
+    router.push(`/search?keyword=${encodeURIComponent(trimmedKeyword)}`);
   };
 
   return (

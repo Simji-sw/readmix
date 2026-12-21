@@ -1,16 +1,13 @@
-import MainHeader from "@/components/layout/MainHeader";
 import BookListHeader from "@/components/BookListHeader";
 import BookList from "@/components/BookList";
 
 import { getBestsellerBooks } from "@/services/bookServices";
 
 export default async function BestSellerPage() {
-  const books = await getBestsellerBooks();
+  const books = await getBestsellerBooks(20);
 
   return (
     <div className="min-h-screen bg-[#FAF9F6] text-[#292824]">
-      <MainHeader />
-
       <main className="mx-auto max-w-5xl px-6 py-12">
         <BookListHeader
           title="BESTSELLER"
