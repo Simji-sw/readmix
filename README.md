@@ -13,6 +13,7 @@
   
 ## 📅 주차별 진행 상황
 - 1주차 (12/06): 서비스 방향 잡기, book 타입 정의와 컴포넌트 일부 작성
+- 2주차 (12/13): main화면 구성, bookList와 bookDetail 컴포넌트 작성
 
 ## Getting Started
 
